@@ -59,9 +59,9 @@ You can either point your agent at this repo and instruct it to install the plug
 
 | Agent | Command / method |
 |---|---|
-| Claude Code | `claude --plugin-dir ./Gregorian-Mode` |
-| Hermes Agent | `hermes plugins install … --no-enable` |
-| Codex | `codex plugin add ./Gregorian-Mode` |
-| Cursor | Settings → Customize → Plugins |
-| GitHub Copilot | VS Code: "Install Plugin From Source" |
-| OpenClaw | `openclaw plugins install git:github.com/…` |
+| Claude Code | `git clone https://github.com/AlastairZeved/Gregorian-Mode.git`, then `claude --plugin-dir ./Gregorian-Mode` |
+| Hermes Agent | `hermes plugins install AlastairZeved/Gregorian-Mode --no-enable`, `hermes plugins enable gregorian-mode`, `hermes gateway restart` |
+| Codex | `git clone https://github.com/AlastairZeved/Gregorian-Mode.git`, then `codex plugin add ./Gregorian-Mode` |
+| Cursor | `git clone https://github.com/AlastairZeved/Gregorian-Mode.git`, then Settings → Customize → Plugins (import the local copy) |
+| GitHub Copilot | VS Code: "Install Plugin From Source" → `https://github.com/AlastairZeved/Gregorian-Mode` |
+| OpenClaw | `openclaw plugins install git:github.com/AlastairZeved/Gregorian-Mode`, `openclaw plugins list` (verify: `Format: bundle`), `openclaw gateway restart` |
